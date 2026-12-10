@@ -118,6 +118,10 @@ For SILA Union diagram automation follow silaunion-automation/SKILL.md and use s
 Скрипт содержит встроенную smoke-проверку SilaAPI.selfTest() (discovery, чтение определения
 модели, рендер, rename round-trip). Актуальные результаты прогонов — в tests/smoke-test.md.
 
+## Лицензия
+
+MIT — см. [LICENSE](LICENSE).
+
 ## Ограничения и подводные камни
 
 - DELETE /api/tree/actions/erase всегда даёт 403 «Access denied» (для любых узлов) —
